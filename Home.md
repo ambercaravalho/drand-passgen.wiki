@@ -6,7 +6,7 @@ Almost every one of the nearly infinite existing random password generators use 
 
 This project leverages both _local_ cryptographic randomness and _external_ _**true**_ randomness from Cloudflare's `drand` service. This drastically enhances the unpredictability and security of the generated passwords.
 
-Key Features:
+### Key Features:
 - User-Friendly Interface: Simple and intuitive design for easy password generation.
 - Customizable Options: Choose password length and include/exclude character types (lowercase, uppercase, numbers, symbols).
 - Enhanced Security: Combines local and external randomness sources for higher entropy.
