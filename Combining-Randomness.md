@@ -13,7 +13,7 @@ window.crypto.getRandomValues(array);
 ### External Randomness
 True randomness is pulled from Cloudflare's drand API, represented as a hexadecimal string of random bytes.
 
-### Combining Process
+## Combining Process
 The XOR (exclusive OR) operation is used to merge local and external randomness byte by byte. This creates a final output that is more secure and less predictable than using either source alone.
 
 ```javascript
@@ -27,7 +27,7 @@ function xorRandomness(local, external) {
 }
 ```
 
-### Advantages of Combining Randomness
+## Advantages of Combining Randomness
 - **Increased Entropy**: The combined randomness provides more unpredictability than either source alone, making it ideal for secure password generation.
 - **Fault Tolerance**: If one source is compromised, the other source maintains the overall security of the output.
 - **Layered Security**: An attacker would need to compromise both the local system and Drand to predict the final output.
